@@ -34,6 +34,7 @@
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/rishumour/Leetcode-Daily/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rishumour/Leetcode-Daily/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/rishumour/Leetcode-Daily/tree/master/2418-minimum-sum-of-squared-difference) |
+| [2751-sliding-subarray-beauty](https://github.com/rishumour/Leetcode-Daily/tree/master/2751-sliding-subarray-beauty) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/rishumour/Leetcode-Daily/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rishumour/Leetcode-Daily/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/rishumour/Leetcode-Daily/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
@@ -100,6 +101,7 @@
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/rishumour/Leetcode-Daily/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/rishumour/Leetcode-Daily/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishumour/Leetcode-Daily/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2751-sliding-subarray-beauty](https://github.com/rishumour/Leetcode-Daily/tree/master/2751-sliding-subarray-beauty) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rishumour/Leetcode-Daily/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/rishumour/Leetcode-Daily/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3349-maximum-length-substring-with-two-occurrences](https://github.com/rishumour/Leetcode-Daily/tree/master/3349-maximum-length-substring-with-two-occurrences) |
@@ -275,6 +277,7 @@
 | ------- |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rishumour/Leetcode-Daily/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/rishumour/Leetcode-Daily/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
+| [2751-sliding-subarray-beauty](https://github.com/rishumour/Leetcode-Daily/tree/master/2751-sliding-subarray-beauty) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rishumour/Leetcode-Daily/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3349-maximum-length-substring-with-two-occurrences](https://github.com/rishumour/Leetcode-Daily/tree/master/3349-maximum-length-substring-with-two-occurrences) |
 ## Counting
