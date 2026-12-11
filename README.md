@@ -95,6 +95,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rishumour/Leetcode-Daily/tree/master/0001-two-sum) |
+| [0076-minimum-window-substring](https://github.com/rishumour/Leetcode-Daily/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/rishumour/Leetcode-Daily/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/rishumour/Leetcode-Daily/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/0424-longest-repeating-character-replacement) |
@@ -220,6 +221,7 @@
 | [0020-valid-parentheses](https://github.com/rishumour/Leetcode-Daily/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/rishumour/Leetcode-Daily/tree/master/0022-generate-parentheses) |
 | [0065-valid-number](https://github.com/rishumour/Leetcode-Daily/tree/master/0065-valid-number) |
+| [0076-minimum-window-substring](https://github.com/rishumour/Leetcode-Daily/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/rishumour/Leetcode-Daily/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/rishumour/Leetcode-Daily/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/rishumour/Leetcode-Daily/tree/master/0242-valid-anagram) |
@@ -286,6 +288,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/rishumour/Leetcode-Daily/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0940-fruit-into-baskets](https://github.com/rishumour/Leetcode-Daily/tree/master/0940-fruit-into-baskets) |
 | [1046-max-consecutive-ones-iii](https://github.com/rishumour/Leetcode-Daily/tree/master/1046-max-consecutive-ones-iii) |
