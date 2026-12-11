@@ -97,6 +97,7 @@
 | [0001-two-sum](https://github.com/rishumour/Leetcode-Daily/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/rishumour/Leetcode-Daily/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/rishumour/Leetcode-Daily/tree/master/0383-ransom-note) |
+| [0424-longest-repeating-character-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishumour/Leetcode-Daily/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0870-magic-squares-in-grid](https://github.com/rishumour/Leetcode-Daily/tree/master/0870-magic-squares-in-grid) |
 | [0940-fruit-into-baskets](https://github.com/rishumour/Leetcode-Daily/tree/master/0940-fruit-into-baskets) |
@@ -223,6 +224,7 @@
 | [0242-valid-anagram](https://github.com/rishumour/Leetcode-Daily/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/rishumour/Leetcode-Daily/tree/master/0301-remove-invalid-parentheses) |
 | [0383-ransom-note](https://github.com/rishumour/Leetcode-Daily/tree/master/0383-ransom-note) |
+| [0424-longest-repeating-character-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0481-magical-string](https://github.com/rishumour/Leetcode-Daily/tree/master/0481-magical-string) |
 | [0678-valid-parenthesis-string](https://github.com/rishumour/Leetcode-Daily/tree/master/0678-valid-parenthesis-string) |
 | [0812-rotate-string](https://github.com/rishumour/Leetcode-Daily/tree/master/0812-rotate-string) |
@@ -282,6 +284,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0940-fruit-into-baskets](https://github.com/rishumour/Leetcode-Daily/tree/master/0940-fruit-into-baskets) |
 | [1046-max-consecutive-ones-iii](https://github.com/rishumour/Leetcode-Daily/tree/master/1046-max-consecutive-ones-iii) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/rishumour/Leetcode-Daily/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
