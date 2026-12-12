@@ -61,6 +61,7 @@
 | [4028-lexicographically-largest-power-array](https://github.com/rishumour/Leetcode-Daily/tree/master/4028-lexicographically-largest-power-array) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/rishumour/Leetcode-Daily/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/rishumour/Leetcode-Daily/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/rishumour/Leetcode-Daily/tree/master/4105-smallest-unique-subarray) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/rishumour/Leetcode-Daily/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4196-maximum-pulse-value-after-one-subarray-rotation](https://github.com/rishumour/Leetcode-Daily/tree/master/4196-maximum-pulse-value-after-one-subarray-rotation) |
@@ -148,6 +149,7 @@
 | [4028-lexicographically-largest-power-array](https://github.com/rishumour/Leetcode-Daily/tree/master/4028-lexicographically-largest-power-array) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/rishumour/Leetcode-Daily/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/rishumour/Leetcode-Daily/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -184,6 +186,7 @@
 | [3840-find-x-value-of-array-ii](https://github.com/rishumour/Leetcode-Daily/tree/master/3840-find-x-value-of-array-ii) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/rishumour/Leetcode-Daily/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/rishumour/Leetcode-Daily/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4245-count-commas-in-range](https://github.com/rishumour/Leetcode-Daily/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/rishumour/Leetcode-Daily/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/rishumour/Leetcode-Daily/tree/master/4256-construct-uniform-parity-array-i) |
@@ -371,6 +374,7 @@
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/rishumour/Leetcode-Daily/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3852-path-existence-queries-in-a-graph-ii](https://github.com/rishumour/Leetcode-Daily/tree/master/3852-path-existence-queries-in-a-graph-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/rishumour/Leetcode-Daily/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/rishumour/Leetcode-Daily/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4257-sum-of-sortable-integers](https://github.com/rishumour/Leetcode-Daily/tree/master/4257-sum-of-sortable-integers) |
 | [4417-number-of-intersecting-interval-pairs-ii](https://github.com/rishumour/Leetcode-Daily/tree/master/4417-number-of-intersecting-interval-pairs-ii) |
 | [4418-number-of-intersecting-interval-pairs-i](https://github.com/rishumour/Leetcode-Daily/tree/master/4418-number-of-intersecting-interval-pairs-i) |
