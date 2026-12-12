@@ -119,6 +119,7 @@
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/rishumour/Leetcode-Daily/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/rishumour/Leetcode-Daily/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishumour/Leetcode-Daily/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [1987-substrings-of-size-three-with-distinct-characters](https://github.com/rishumour/Leetcode-Daily/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rishumour/Leetcode-Daily/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2751-sliding-subarray-beauty](https://github.com/rishumour/Leetcode-Daily/tree/master/2751-sliding-subarray-beauty) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rishumour/Leetcode-Daily/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -258,6 +259,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/rishumour/Leetcode-Daily/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1823-determine-if-string-halves-are-alike](https://github.com/rishumour/Leetcode-Daily/tree/master/1823-determine-if-string-halves-are-alike) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishumour/Leetcode-Daily/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [1987-substrings-of-size-three-with-distinct-characters](https://github.com/rishumour/Leetcode-Daily/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
 | [2039-sum-game](https://github.com/rishumour/Leetcode-Daily/tree/master/2039-sum-game) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/rishumour/Leetcode-Daily/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2496-count-days-spent-together](https://github.com/rishumour/Leetcode-Daily/tree/master/2496-count-days-spent-together) |
@@ -318,6 +320,7 @@
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/rishumour/Leetcode-Daily/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rishumour/Leetcode-Daily/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/rishumour/Leetcode-Daily/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
+| [1987-substrings-of-size-three-with-distinct-characters](https://github.com/rishumour/Leetcode-Daily/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rishumour/Leetcode-Daily/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2751-sliding-subarray-beauty](https://github.com/rishumour/Leetcode-Daily/tree/master/2751-sliding-subarray-beauty) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rishumour/Leetcode-Daily/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -328,6 +331,7 @@
 | [0383-ransom-note](https://github.com/rishumour/Leetcode-Daily/tree/master/0383-ransom-note) |
 | [1034-subarrays-with-k-different-integers](https://github.com/rishumour/Leetcode-Daily/tree/master/1034-subarrays-with-k-different-integers) |
 | [1823-determine-if-string-halves-are-alike](https://github.com/rishumour/Leetcode-Daily/tree/master/1823-determine-if-string-halves-are-alike) |
+| [1987-substrings-of-size-three-with-distinct-characters](https://github.com/rishumour/Leetcode-Daily/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/rishumour/Leetcode-Daily/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
 |  |
