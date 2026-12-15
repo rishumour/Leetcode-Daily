@@ -8,6 +8,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/rishumour/Leetcode-Daily/tree/master/0004-median-of-two-sorted-arrays) |
 | [0016-3sum-closest](https://github.com/rishumour/Leetcode-Daily/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/rishumour/Leetcode-Daily/tree/master/0018-4sum) |
+| [0078-subsets](https://github.com/rishumour/Leetcode-Daily/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rishumour/Leetcode-Daily/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rishumour/Leetcode-Daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rishumour/Leetcode-Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -157,6 +158,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/rishumour/Leetcode-Daily/tree/master/0078-subsets) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rishumour/Leetcode-Daily/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [1487-cinema-seat-allocation](https://github.com/rishumour/Leetcode-Daily/tree/master/1487-cinema-seat-allocation) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rishumour/Leetcode-Daily/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -396,6 +398,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/rishumour/Leetcode-Daily/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/rishumour/Leetcode-Daily/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/rishumour/Leetcode-Daily/tree/master/0301-remove-invalid-parentheses) |
 ## Bracket Sequences
 |  |
